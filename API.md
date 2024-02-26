@@ -1,8 +1,8 @@
 # API
 
-## /api/login
+## `/api/login`
 
-### POST
+### `POST`
 
 - To check if it's Wille
 
@@ -21,9 +21,9 @@
 
 ---
 
-## /api/threads
+## `/api/threads`
 
-### GET
+### `GET`
 
 - To get existing threads
 
@@ -41,7 +41,7 @@
 | status | number | |
 | data | Thread[] | |
 
-### POST
+### `POST`
 
 - To add a new thread to the database
 
@@ -63,9 +63,9 @@
 | message | string | |
 | status | number | |
 
-## /api/tags
+## `/api/tags`
 
-### GET
+### `GET`
 
 - To get exiting tags
 
