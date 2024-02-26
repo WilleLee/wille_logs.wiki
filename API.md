@@ -1,5 +1,27 @@
 # API
 
+## models
+
+### Thread
+
+| key | value | etc |
+| --- | --- | --- |
+| _id | string | |
+| text | string | |
+| tags | Tag[] | |
+| book | object | |
+| book.title | string | |
+| book.author | string | |
+| book.page | number | |
+| book.createdAt | string | |
+
+### Tag
+
+| key | value | etc |
+| --- | --- | --- |
+| _id | string | |
+| name | string | |
+
 ## /api/login
 
 ### POST
@@ -23,6 +45,24 @@
 
 ## /api/threads
 
+### GET
+
+- To get existing threads
+
+#### Request Params
+
+| key | type | etc |
+| --- | --- | --- |
+| tag | string | |
+
+#### Response Data
+
+| key | type | etc |
+| --- | --- | --- |
+| message | string | |
+| status | number | |
+| data | Thread[] | |
+
 ### POST
 
 - To add a new thread to the database
@@ -44,3 +84,23 @@
 | --- | --- | --- |
 | message | string | |
 | status | number | |
+
+## /api/tags
+
+### GET
+
+- To get exiting tags
+
+#### Request Params
+
+| key | type | etc |
+| --- | --- | --- |
+| | | |
+
+#### Response Data
+
+| key | type | etc |
+| --- | --- | --- |
+| message | string | |
+| status | number | |
+| data | Tag[] | |
